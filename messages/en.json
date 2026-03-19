@@ -1,0 +1,12 @@
+{
+  "title": "Localization POC",
+  "description": "This is a proof-of-concept for runtime localization with S3.",
+  "greeting": "Hello! Welcome to our application.",
+  "language": "Language",
+  "switchLocale": "Switch to Thai",
+  "test":"asdasd",
+  "page1":{
+    "title": "Page 1",
+    "description": "Description for page 1"
+  }
+}

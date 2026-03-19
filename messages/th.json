@@ -1,0 +1,7 @@
+{
+  "title": "POC การแปลภาษา",
+  "description": "นี่คือ proof-of-concept สำหรับการแปลภาษาแบบ runtime ด้วย S3",
+  "greeting": "สวัสดี! ยินดีต้อนรับสู่แอปพลิเคชันของเรา",
+  "language": "ภาษา",
+  "switchLocale": "เปลี่ยนเป็นภาษาอังกฤษ"
+}
